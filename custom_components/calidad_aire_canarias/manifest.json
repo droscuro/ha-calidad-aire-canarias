@@ -5,13 +5,13 @@
     "weather_alerts.air_quality_pollen"
   ],
   "codeowners": [
-    "@alejandrojara"
+    "@droscuro"
   ],
   "config_flow": true,
-  "documentation": "https://github.com/alejandrojara/ha-calidad-aire-canarias",
+  "documentation": "https://github.com/droscuro/ha-calidad-aire-canarias",
   "integration_type": "service",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/alejandrojara/ha-calidad-aire-canarias/issues",
+  "issue_tracker": "https://github.com/droscuro/ha-calidad-aire-canarias/issues",
   "requirements": [],
   "version": "20261120.1"
 }
