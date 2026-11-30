@@ -8,8 +8,7 @@ from typing import Final
 DOMAIN: Final = "calidad_aire_canarias"
 VERSION: Final = "20261120.1"
 USER_AGENT: Final = (
-    f"ha-calidad-aire-canarias/{VERSION} "
-    "(+https://github.com/alejandrojara/ha-calidad-aire-canarias)"
+    f"ha-calidad-aire-canarias/{VERSION} (+https://github.com/droscuro/ha-calidad-aire-canarias)"
 )
 
 MANUFACTURER: Final = "Gobierno de Canarias"

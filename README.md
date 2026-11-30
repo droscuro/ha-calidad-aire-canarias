@@ -1,21 +1,21 @@
 # Calidad del Aire - Gobierno de Canarias (`ha-calidad-aire-canarias`)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/alejandrojara/ha-calidad-aire-canarias/main/custom_components/calidad_aire_canarias/brand/icon.png" alt="Calidad del Aire - Gobierno de Canarias" width="140" height="140" />
+  <img src="https://raw.githubusercontent.com/droscuro/ha-calidad-aire-canarias/main/custom_components/calidad_aire_canarias/brand/icon.png" alt="Calidad del Aire - Gobierno de Canarias" width="140" height="140" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/alejandrojara/ha-calidad-aire-canarias/actions/workflows/ci.yml"><img src="https://github.com/alejandrojara/ha-calidad-aire-canarias/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-  <a href="https://github.com/alejandrojara/ha-calidad-aire-canarias/actions/workflows/hassfest.yml"><img src="https://github.com/alejandrojara/ha-calidad-aire-canarias/actions/workflows/hassfest.yml/badge.svg" alt="hassfest" /></a>
-  <a href="https://github.com/alejandrojara/ha-calidad-aire-canarias/actions/workflows/hacs.yml"><img src="https://github.com/alejandrojara/ha-calidad-aire-canarias/actions/workflows/hacs.yml/badge.svg" alt="HACS" /></a>
-  <a href="https://github.com/alejandrojara/ha-calidad-aire-canarias/releases"><img src="https://img.shields.io/badge/version-20261120.1-blue.svg" alt="Version" /></a>
-  <a href="https://github.com/alejandrojara/ha-calidad-aire-canarias/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT" /></a>
+  <a href="https://github.com/droscuro/ha-calidad-aire-canarias/actions/workflows/ci.yml"><img src="https://github.com/droscuro/ha-calidad-aire-canarias/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+  <a href="https://github.com/droscuro/ha-calidad-aire-canarias/actions/workflows/hassfest.yml"><img src="https://github.com/droscuro/ha-calidad-aire-canarias/actions/workflows/hassfest.yml/badge.svg" alt="hassfest" /></a>
+  <a href="https://github.com/droscuro/ha-calidad-aire-canarias/actions/workflows/hacs.yml"><img src="https://github.com/droscuro/ha-calidad-aire-canarias/actions/workflows/hacs.yml/badge.svg" alt="HACS" /></a>
+  <a href="https://github.com/droscuro/ha-calidad-aire-canarias/releases"><img src="https://img.shields.io/badge/version-20261120.1-blue.svg" alt="Version" /></a>
+  <a href="https://github.com/droscuro/ha-calidad-aire-canarias/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT" /></a>
 </p>
 
 Integración personalizada **no oficial** para **Home Assistant** (compatible con el **Home Assistant Marketplace** y **HACS**) que consulta la **API pública de Calidad del Aire del Gobierno de Canarias (v1)** (`https://www3.gobiernodecanarias.org/calidadambiental/calidadaire/anemo`) para monitorizar el Índice de Calidad del Aire (ICA), los contaminantes y los parámetros meteorológicos de cada estación activa.
 
 > [!IMPORTANT]
-> **Componente no oficial:** Este proyecto es una integración comunitaria independiente desarrollada por terceros. **No está afiliado, patrocinado, avalado ni soportado oficialmente por el Gobierno de Canarias ni por la Consejería de Transición Ecológica y Energía.** Para soporte o incidencias técnicas de esta integración utiliza únicamente el [issue tracker de este repositorio](https://github.com/alejandrojara/ha-calidad-aire-canarias/issues) y nunca los canales de atención del Gobierno de Canarias.
+> **Componente no oficial:** Este proyecto es una integración comunitaria independiente desarrollada por terceros. **No está afiliado, patrocinado, avalado ni soportado oficialmente por el Gobierno de Canarias ni por la Consejería de Transición Ecológica y Energía.** Para soporte o incidencias técnicas de esta integración utiliza únicamente el [issue tracker de este repositorio](https://github.com/droscuro/ha-calidad-aire-canarias/issues) y nunca los canales de atención del Gobierno de Canarias.
 
 ---
 
@@ -54,9 +54,9 @@ Integración personalizada **no oficial** para **Home Assistant** (compatible co
 
 ### Mediante Home Assistant Marketplace (Home Assistant 2026.11 o superior — recomendado)
 
-[![Abrir repositorio en Home Assistant Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=alejandrojara&repository=ha-calidad-aire-canarias&category=integration)
+[![Abrir repositorio en Home Assistant Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=droscuro&repository=ha-calidad-aire-canarias&category=integration)
 
-1. Pulsa el botón superior, o ve a **Ajustes → Marketplace** → menú superior derecho (`⋮`) → **Repositorios personalizados** y añade `https://github.com/alejandrojara/ha-calidad-aire-canarias` con la categoría **Integración**.
+1. Pulsa el botón superior, o ve a **Ajustes → Marketplace** → menú superior derecho (`⋮`) → **Repositorios personalizados** y añade `https://github.com/droscuro/ha-calidad-aire-canarias` con la categoría **Integración**.
 2. Instala **Calidad del Aire - Gobierno de Canarias**. En instalaciones nuevas con flujo de configuración, el Marketplace carga la integración automáticamente (si actualizas una versión anterior, reinicia Home Assistant cuando se indique).
 3. Añade tu estación desde **Ajustes → Dispositivos y servicios → Añadir integración**, o con este botón:
 
@@ -64,9 +64,9 @@ Integración personalizada **no oficial** para **Home Assistant** (compatible co
 
 ### Mediante HACS (Home Assistant 2025.8 – 2026.10)
 
-[![Añadir repositorio a HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=alejandrojara&repository=ha-calidad-aire-canarias&category=integration)
+[![Añadir repositorio a HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=droscuro&repository=ha-calidad-aire-canarias&category=integration)
 
-1. Pulsa el botón superior (o abre **HACS** → `⋮` → **Repositorios personalizados** y añade `https://github.com/alejandrojara/ha-calidad-aire-canarias` con la categoría **Integración**).
+1. Pulsa el botón superior (o abre **HACS** → `⋮` → **Repositorios personalizados** y añade `https://github.com/droscuro/ha-calidad-aire-canarias` con la categoría **Integración**).
 2. Busca **Calidad del Aire - Gobierno de Canarias** e instálala.
 3. Reinicia Home Assistant y añade la integración desde **Ajustes → Dispositivos y servicios → Añadir integración**.
 
